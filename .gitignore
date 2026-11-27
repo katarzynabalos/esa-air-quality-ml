@@ -1,0 +1,20 @@
+# PyCharm & IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+
+# Generated / cached data (optional — uncomment if you don't want to track them)
+# data/processed/
+# data/external/poland.geojson

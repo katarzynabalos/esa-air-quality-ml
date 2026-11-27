@@ -1,0 +1,10 @@
+geopandas==1.2.0
+ipykernel
+jupyter
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+statsmodels==0.14.6
